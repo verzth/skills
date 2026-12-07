@@ -20,7 +20,7 @@ compatibility: Designed for Claude Code, Cursor, Gemini CLI, OpenClaw, OpenCode,
 allowed-tools: Read Edit Write Glob Grep Bash(go:*) Bash(buf:*) Bash(make:*) Bash(git:*) Bash(goose:*) Bash(supervisorctl:*) Bash(protoc:*) Bash(protoc-go-inject-tag:*) Bash(golangci-lint:*) Bash(staticcheck:*) Bash(govulncheck:*) Bash(pprof:*) Bash(go tool:*) Agent AskUserQuestion WebFetch
 metadata:
   author: Dodi (Verzth)
-  version: "1.5.0"
+  version: "1.5.1"
   openclaw:
     emoji: "🧩"
     homepage: https://github.com/verzth/skills/tree/main/skills/golang-developer

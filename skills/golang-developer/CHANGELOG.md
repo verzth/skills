@@ -4,6 +4,12 @@ All notable changes to the `golang-developer` skill are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/).
 
+## [1.5.1] — 2026-12-07
+
+### Changed
+
+- `provider-integration-patterns.md`: the TOTP example now imports `github.com/verzth/go-utils` instead of the private-host path, so the reference points at the public GitHub repository.
+
 ## [1.5.0] — 2026-08-03
 
 ### Added

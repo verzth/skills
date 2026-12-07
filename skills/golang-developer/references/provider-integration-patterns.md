@@ -293,7 +293,7 @@ func (g *OrderClientImpl) Get(in *adminv1.GetOrderReqRPC) (r *adminv1.GetOrderRe
 Both patterns use TOTP (Time-based One-Time Password) for inter-service authentication:
 
 ```go
-import "git.verzth.work/go/utils"
+import "github.com/verzth/go-utils"
 
 func (g *OrderClientImpl) getContext() (ctx context.Context, cancel context.CancelFunc) {
     ctx = context.Background()
